@@ -1,0 +1,30 @@
+// Juego de iconos propio (trazo de 1,8 sobre una rejilla de 24). Sin dependencias.
+const P = {
+  panel: '<path d="M4 4h7v9H4zM13 4h7v5h-7zM13 11h7v9h-7zM4 15h7v5H4z"/>',
+  matriz: '<path d="M4 4h16v16H4zM4 9.3h16M4 14.7h16M9.3 4v16M14.7 4v16"/>',
+  accion: '<path d="M4 4h16v16H4zM8 12.5l3 3 5.5-6.5"/>',
+  alerta: '<path d="M12 3.5 21.5 20h-19zM12 10v4.5M12 17.2v.3"/>',
+  lupa: '<circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/>',
+  grafico: '<path d="M4 4v16h16M8.5 16v-4M13 16V8M17.5 16v-6"/>',
+  areas: '<path d="M9 3.5h6v5H9zM3.5 15.5h6v5h-6zM14.5 15.5h6v5h-6zM12 8.5V12M6.5 15.5V12h11v3.5"/>',
+  catalogo: '<path d="M5 4h14v16H5zM9 4v16M12.5 8.5h3.5M12.5 12h3.5"/>',
+  metodo: '<circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4"/><path d="M12 12h.01"/>',
+  personas: '<circle cx="9" cy="8.5" r="3.5"/><path d="M3 20c0-3.6 2.7-6 6-6s6 2.4 6 6M15.5 5.3a3.5 3.5 0 0 1 0 6.4M17.5 14.4c2.1.8 3.5 2.8 3.5 5.6"/>',
+  auditoria: '<path d="M6 3.5h9l4 4v13H6zM15 3.5v4h4M9 12h7M9 16h7"/>',
+  ajustes: '<path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/>',
+  megafono: '<path d="M4 10v4h3l10 5V5L7 10zM7 14l1.5 6H11l-1.200-5M20 9.500v5"/>',
+  campana: '<path d="M6 16V11a6 6 0 0 1 12 0v5l1.500 2h-15zM10 20.500h4"/>',
+  usuario: '<circle cx="12" cy="8" r="4"/><path d="M4.500 20.500c0-4 3.400-6.500 7.500-6.500s7.500 2.500 7.500 6.500"/>',
+  menu: '<path d="M4 6.500h16M4 12h16M4 17.500h16"/>',
+  cerrar: '<path d="m6 6 12 12M18 6 6 18"/>',
+  papelera: '<path d="M4.500 7h15M9.500 7V4.500h5V7M6.500 7l1 13h9l1-13M10 11v5M14 11v5"/>',
+  clip: '<path d="m19 11-7.500 7.500a4.500 4.500 0 0 1-6.400-6.400l8-8a3 3 0 0 1 4.300 4.300l-8 8a1.500 1.500 0 0 1-2.200-2.200L14.500 7"/>',
+  archivo: '<path d="M6 3.500h9l4 4v13H6zM15 3.500v4h4"/>',
+  camara: '<path d="M3.500 7.500h4l1.500-2.500h6l1.500 2.500h4v12h-17z"/><circle cx="12" cy="13" r="3.500"/>',
+  volver: '<path d="m14.500 5-7 7 7 7"/>',
+  casi: '<path d="M13 3 5 13.500h6L10 21l9-11h-6z"/>',
+  herida: '<path d="M4 4h16v16H4zM12 8v8M8 12h8"/>',
+  hecho: '<path d="m5 12.500 4.500 4.500L19 7"/>',
+};
+
+export const svg = (nombre) => `<svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false">${P[nombre] || ''}</svg>`;
