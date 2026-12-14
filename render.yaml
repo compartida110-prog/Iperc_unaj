@@ -17,6 +17,8 @@ services:
         value: "1"
       - key: SEED_DATOS
         value: "1"
+      - key: DATABASE_URL
+        sync: false
       - key: JWT_SECRET
         generateValue: true
       - key: ADMIN_PASSWORD
